@@ -1,68 +1,64 @@
 # Machine Control System Dashboard
 
-A real-time IoT-based machine monitoring and control dashboard for industrial equipment management.
+A robust, real-time IoT-based machine monitoring and control dashboard designed for industrial equipment management.
 
-## Features
+## Key Features
 
-- Real-time machine monitoring
-- Live data visualization
-- Control panel interface
-- Alerts and notifications
-- Responsive dashboard design
+- **Real-Time Machine Monitoring**: Track the operational status of industrial equipment continuously.
+- **Live Data Visualization**: View detailed metrics and sensor data through interactive, auto-updating charts.
+- **Control Panel Interface**: Perform direct actions and operations on machinery with secure controls.
+- **Alerts and Notifications**: Receive immediate alerts for critical system thresholds and operational anomalies.
+- **Responsive Design**: Access the dashboard from desktops, tablets, or mobile devices without loss of functionality.
 
-## Development
+## Development Setup
 
-**Use your preferred IDE**
+The project requires Node.js and npm to be installed on your development machine.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes.
+### Prerequisites
+- Node.js (v18 or higher recommended)
+- npm (Node Package Manager)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Installation
 
-Follow these steps:
+1. Clone the repository to your local machine:
+   ```sh
+   git clone <REPOSITORY_URL>
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. Navigate to the project directory:
+   ```sh
+   cd <PROJECT_DIRECTORY>
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. Install the required dependencies:
+   ```sh
+   npm install
+   ```
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. Start the development server:
+   ```sh
+   npm run dev
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+The application will be accessible at `http://localhost:8080`.
 
-**Edit a file directly in GitHub**
+## Technical Stack
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This project leverages modern frontend technologies:
 
-**Use GitHub Codespaces**
+- **Framework**: React with Vite
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Component Library**: shadcn/ui
+- **Data Visualization**: Recharts
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Deployment Instructions
 
-## What technologies are used for this project?
+The application can be built for production and deployed to any static web hosting service.
 
-This project is built with:
+1. Build the production bundle:
+   ```sh
+   npm run build
+   ```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-You can deploy this project using any static hosting service such as:
-
-- Vercel
-- Netlify
-- GitHub Pages
-- AWS S3 + CloudFront
+2. Deploy the generated `dist` directory to your preferred hosting provider (e.g., AWS S3, Vercel, Netlify, or Nginx).

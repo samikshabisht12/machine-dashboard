@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from "recharts";
 import { SensorData } from "@/types/machine";
@@ -12,7 +12,7 @@ interface LiveChartProps {
   icon: React.ReactNode;
 }
 
-const LiveChart = ({ title, unit, color, threshold, currentValue, icon }: LiveChartProps) => {
+const LiveChart = React.memo(({ title, unit, color, threshold, currentValue, icon }: LiveChartProps) => {
   const [data, setData] = useState<SensorData[]>([]);
 
   // Simulate real-time data updates
@@ -98,6 +98,8 @@ const LiveChart = ({ title, unit, color, threshold, currentValue, icon }: LiveCh
       </CardContent>
     </Card>
   );
-};
+});
+
+LiveChart.displayName = "LiveChart";
 
 export default LiveChart;
